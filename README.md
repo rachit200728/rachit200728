@@ -25,7 +25,6 @@
 name: Rachit Trivedi
 education: B.Tech in Computer Science Engineering
 interests:
-  - Artificial Intelligence
   - Software Development
   - AI Agents & Automation
   - Problem Solving
