@@ -28,10 +28,6 @@ interests:
   - Software Development
   - AI Agents & Automation
   - Problem Solving
-currently_learning:
-  - Java
-  - Web Development
-  - AI & Machine Learning
 goal: Build technology that solves real-world problems
 ```
 
@@ -69,7 +65,7 @@ An investigative analytics project designed to visualize connections between ent
 - 📊 Analysis of connections and interaction patterns
 - 🧠 Exploring AI-assisted investigative insights
 
-**Tech:** Add your actual project technologies here.
+**Tech:** 
 
 [View Repository](https://github.com/rachit200728/YOUR_CRIMINAL_NETWORK_REPO)
 
@@ -80,7 +76,7 @@ An AI-agent-focused project exploring intelligent workflows and payment-related 
 - ⚙️ Exploring agent-based automation
 - 💡 Building practical AI-driven workflows
 
-**Tech:** Add your actual project technologies here.
+**Tech:** 
 
 [View Repository](https://github.com/rachit200728/YOUR_AGENTPAY_REPO)
 
